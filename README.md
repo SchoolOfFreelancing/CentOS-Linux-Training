@@ -4,6 +4,11 @@ CentOS Linux Training Module
 
 This intensive 5-day CentOS training focuses on practical CentOS system administration, server security, networking, automation, and troubleshooting using real-world scenarios.
 
+![Duration](https://img.shields.io/badge/Duration-5%20Days-blue)
+![Level](https://img.shields.io/badge/Level-Beginner%20to%20Advanced-orange)
+![Format](https://img.shields.io/badge/Format-Hands--on%20Labs-brightgreen)
+![License](https://img.shields.io/badge/License-MIT-lightgrey)
+
 Overview
 The CentOS Linux Training Module is designed for beginners, IT professionals, DevOps engineers, cloud administrators, and freelancers who want to develop practical Linux administration skills.
 Throughout this bootcamp, participants will deploy, configure, secure, monitor, and maintain production-ready CentOS servers while learning industry best practices.
